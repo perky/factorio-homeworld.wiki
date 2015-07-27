@@ -1,7 +1,7 @@
 ### Homeworld Portal
 ![](https://github.com/perky/factorio-homeworld/blob/master/graphics/entity/portal/portal.png?raw=true)
 
-This is your only hope at getting resources to your people. The portal will only operate once they have switched on the portal on your home planet. To do so, build a radar so you can establish communications. Once active the portal transfer it's inventory once a minute.
+This is your only hope at getting resources to your people. The portal will only operate once they have switched on the portal on your home planet. To do so, build a radar so you can establish communications. Once active, the portal transfers it's inventory once a minute.
 
 ***
 
