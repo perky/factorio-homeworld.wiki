@@ -7,5 +7,5 @@ Your race is almost extinct. Only a handful of people survive on your home plane
 
 - [[Buildings]].
 - Items.
-- Production chains.
+- [[Production chains]].
 - [[Needs]].
