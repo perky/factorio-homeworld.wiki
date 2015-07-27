@@ -1,5 +1,3 @@
-# Buildings
-
 ### Homeworld Portal
 ![](https://github.com/perky/factorio-homeworld/blob/master/graphics/entity/portal/portal.png?raw=true)
 
