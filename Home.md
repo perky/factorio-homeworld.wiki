@@ -5,7 +5,7 @@ Your race is almost extinct. Only a handful of people survive on your home plane
 ## Contents
 *Note: if have not played homeworld yet I recommend you play without reading this wiki as it may spoil part of the experience.*
 
-- Buildings.
+- [[Buildings]].
 - Items.
 - Production chains.
 - Needs.
