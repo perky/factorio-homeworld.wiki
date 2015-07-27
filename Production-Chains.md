@@ -1,0 +1,49 @@
+## Building Materials.
+- Building Materials
+ - Steel
+   - Iron Plate
+     - Iron Ore
+ - Concrete
+    - Sand
+    - Water
+    - Brick
+      - Stone
+ - Brick
+    - Stone
+ - Wood (synthetically created)
+    - Raw Wood
+    - Plastic
+      - Coal
+      - Petroleum Gas
+         - Light Oil / Heavy Oil
+            - Crude Oil
+            - Water
+
+## Portable Electronics
+- Portable Electronics
+ - Battery
+   - Sulfuric Acid
+      - Water
+      - *Iron Plate*
+      - Sulfur
+        - Water
+        - *Petroleum Gas*
+    - *Iron Plate*
+ - Processing Unit
+    - *Sulfuric Acid*
+    - Green Circuit
+      - Iron Plate
+        - Iron Ore
+      - *Copper Wire*
+    - Red Circuit
+      - *Plastic*
+      - *Green Circuit*
+      - Copper Wire
+         - Copper Plate
+           - Copper Ore
+ - Plastic
+      - Coal
+      - Petroleum Gas
+         - Light Oil / Heavy Oil
+            - Crude Oil
+            - Water
