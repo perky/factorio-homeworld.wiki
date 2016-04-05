@@ -4,7 +4,7 @@ Your race is almost extinct. Only a handful of people survive on your home plane
 ## Quick Start
 When you first start you will have a *Portal* in you inventory, place it in the world and stand near it. A GUI panel will appear in the top-left of the screen. This panel will give you information on your homeworld's population, tier and the needs. Each need has a progress bar that indicates how much your supply has satisfied that need, you should aim to have all needs fully satisfied for the fastest population growth.
 
-First research *Agriculture* and build a *Fishery* in water. Then build a *Sawmill* in a forest and fill it with coal.
+First research *Agriculture* and build a *Fishery* in water. Then build a *Sawmill* in a forest and fill it with coal. Place the collected *Raw Fish* and *Raw Wood* into the *Portal*. You'll want to then automate this process and that will get you started.
 
 
 ## Contents
