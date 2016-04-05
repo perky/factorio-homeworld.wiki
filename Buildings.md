@@ -1,7 +1,7 @@
 ### Homeworld Portal
 ![](https://github.com/perky/factorio-homeworld/blob/master/graphics/entity/portal/portal.png?raw=true)
 
-This is your only hope at getting resources to your people. The portal will only operate once they have switched on the portal on your home planet. To do so, build a radar so you can establish communications. Once active, the portal transfers it's inventory once a minute.
+This is your only hope at getting resources to your people. The portal will transport it's inventory over to your homeworld at regular intervals.
 
 ***
 
@@ -15,14 +15,14 @@ Build this on water to collect raw fish. The yield of fish is affected by the wa
 ### Sawmill
 ![](http://i.imgur.com/dq0wBMa.gif)
 
-The Sawmill will chop down all the trees up to 20 tiles away. It requires some kind of solid fuel to operate.
+The Sawmill will automatically chop down all the trees up to 20 tiles away. It requires some kind of solid fuel to operate.
 
 ***
 
 ### Farm
 ![](http://i.imgur.com/jhCnpTD.gif)
 
-The farm will grow crops once a day. A farm will yield *wheat*, *hops*, *vegetables* and *grapes* at a ratio of 4:2:2:1. The yield is affected by the soil richness and the pollution. The best tiles to build farms on are bright green grass, the worst being sand.
+The farm will grow crops every 4-6 days. A farm will yield *wheat*, *hops*, *vegetables* and *grapes* at a ratio of 4:2:2:1. The yield is affected by the soil richness and the pollution. The best tiles to build farms on are bright green grass next to water.
 
 ***
 
@@ -41,9 +41,9 @@ The distillery is used for creating alcoholic beverages such as *beer* and *wine
 ### Seeder
 ![](http://i.imgur.com/L9K8JqA.png)
 
-The Seeder is researched with *Terraforming 1*. The seeder will automatically plant trees around it. In order to operate the seeder you need to create a *seeder program* which instructs the seeder what trees to plant. There are 5 seeder programs you can craft. The program goes in the top-left slot and is one use only.
+The Seeder is researched with *Terraforming 1*. The seeder will automatically plant trees around it. In order to operate the seeder you need to create a *seeder program* which instructs the seeder what trees to plant. There are 5 seeder programs you can craft. The program goes in the top-left slot and is consumed.
 
 ***
 
 ### Terraformer
-The Terraformer is like the seeder in that it takes a *terraform program*. It is researched with *Terraforming 2*. There are 5 terraform programs you can input: *Grass*, *Dirt*, *Sand*, *Stone* and *Concrete*. These programs are one use only. Once active the Terraformer will change the tiles around it according to the program.
+The Terraformer is like the seeder in that it takes a *terraform program*. It is researched with *Terraforming 2*. There are 5 terraform programs you can input: *Grass*, *Dirt*, *Sand*, *Stone* and *Concrete*. Once active the Terraformer will change the tiles around it according to the program.
